@@ -1,11 +1,7 @@
-version="1.37.*"
+version="2.0"
 tags={
 	"Alternative History"
 	"Gameplay"
-	"Historical"
-	"Missions And Decisions"
 }
-name="Better slavic: Changes in cultures (core)"
-supported_version="1.37.*"
-path="/home/jmc/.local/share/Steam/steamapps/workshop/content/236850/bscore"
-remote_file_id="bscore"
+name="Better Slavic"
+supported_version="v1.37.1.0"
