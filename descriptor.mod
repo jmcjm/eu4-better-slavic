@@ -1,7 +1,7 @@
-version="2.0"
+version="2.1"
 tags={
 	"Alternative History"
 	"Gameplay"
 }
 name="Better Slavic"
-supported_version="v1.37.1.0"
+supported_version="v1.37.*"

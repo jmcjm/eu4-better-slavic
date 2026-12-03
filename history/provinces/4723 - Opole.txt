@@ -1,7 +1,6 @@
 owner = OPL
 controller = OPL
 culture = schlesian
-add_core = SIL
 religion = catholic
 hre = yes
 base_tax = 3 
@@ -11,6 +10,7 @@ is_city = yes
 trade_goods = grain
 base_manpower = 2
 add_core = OPL
+add_core = SIL
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL

@@ -4,8 +4,8 @@ government_rank = 1
 technology_group = eastern
 primary_culture = transylvanian
 add_accepted_culture = hungarian
-religion = catholic
 historical_friend = BUL
+religion = catholic
 capital = 1951	# Alba Iulia
 
 
@@ -21,8 +21,8 @@ capital = 1951	# Alba Iulia
 
 1415.1.1 = {
 	monarch = {
-		name = "MiklÃ³s"
-		dynasty = "CsÃ¡ki"
+		name = "Miklós"
+		dynasty = "Csáki"
 		adm = 2
 		dip = 1
 		mil = 2
@@ -31,19 +31,19 @@ capital = 1951	# Alba Iulia
 
 1445.1.1 = {
 	monarch = {
-		name = "JÃ¡nos"
+		name = "János"
 		dynasty = "Hunyadi"
 		adm = 3
 		dip = 3
 		mil = 5
-		leader = {	name = "JÃ¡nos Hunyadi"	type = general	fire = 4	shock = 4	manuever = 4	siege = 1	death_date = 1456.8.11 }
+		leader = {	name = "János Hunyadi"	type = general	fire = 4	shock = 4	manuever = 4	siege = 1	death_date = 1456.8.11 }
 	}
 }
 
 1511.1.1 = {
 	monarch = {
-		name = "JÃ¡nos I"
-		dynasty = "ZÃ¡polya"
+		name = "János I"
+		dynasty = "Zápolya"
 		adm = 4
 		dip = 3
 		mil = 2
@@ -52,8 +52,8 @@ capital = 1951	# Alba Iulia
 
 1540.7.22 = {
 	monarch = {
-		name = "JÃ¡nos II"
-		dynasty = "ZÃ¡polya"
+		name = "János II"
+		dynasty = "Zápolya"
 		adm = 1
 		dip = 2
 		mil = 2
@@ -63,8 +63,8 @@ capital = 1951	# Alba Iulia
 
 1571.3.14 = {
 	monarch = {
-		name = "IstvÃ¡n"
-		dynasty = "BÃ¡thory"
+		name = "István"
+		dynasty = "Báthory"
 		adm = 5
 		dip = 2
 		mil = 6
@@ -74,7 +74,7 @@ capital = 1951	# Alba Iulia
 1576.5.3 = {
 	monarch = {
 		name = "Christofer"
-		dynasty = "BÃ¡thory"
+		dynasty = "Báthory"
 		adm = 1
 		dip = 2
 		mil = 2
@@ -84,7 +84,7 @@ capital = 1951	# Alba Iulia
 1581.1.1 = {
 	monarch = {
 		name = "Sigismund"
-		dynasty = "BÃ¡thory"
+		dynasty = "Báthory"
 		adm = 1
 		dip = 2
 		mil = 2
@@ -113,7 +113,7 @@ capital = 1951	# Alba Iulia
 
 1605.1.1 = {
 	monarch = {
-		name = "IstvÃ¡n"
+		name = "István"
 		dynasty = "Bocskai"
 		adm = 2
 		dip = 2
@@ -123,8 +123,8 @@ capital = 1951	# Alba Iulia
 
 1606.12.30 = {
 	monarch = {
-		name = "GÃ¡bor"
-		dynasty = "BÃ¡thory"
+		name = "Gábor"
+		dynasty = "Báthory"
 		adm = 4
 		dip = 3
 		mil = 2
@@ -133,7 +133,7 @@ capital = 1951	# Alba Iulia
 
 1613.1.1 = {
 	monarch = {
-		name = "GÃ¡bor"
+		name = "Gábor"
 		dynasty = "Bethlen"
 		adm = 4
 		dip = 5
@@ -143,8 +143,8 @@ capital = 1951	# Alba Iulia
 
 1629.11.17 = {
 	monarch = {
-		name = "GyÃ¶rgy I"
-		dynasty = "RÃ¡kÃ³czy"
+		name = "György I"
+		dynasty = "Rákóczy"
 		adm = 2
 		dip = 2
 		mil = 3
@@ -153,9 +153,9 @@ capital = 1951	# Alba Iulia
 
 1629.11.17 = {
 	heir = {
-		name = "GyÃ¶rgy"
-		monarch_name = "GyÃ¶rgy II"
-		dynasty = "RÃ¡kÃ³czy"
+		name = "György"
+		monarch_name = "György II"
+		dynasty = "Rákóczy"
 		birth_date = 1621.1.30
 		death_date = 1660.6.7
 		claim = 95
@@ -167,8 +167,8 @@ capital = 1951	# Alba Iulia
 
 1648.1.1 = {
 	monarch = {
-		name = "GyÃ¶rgy II"
-		dynasty = "RÃ¡kÃ³czy"
+		name = "György II"
+		dynasty = "Rákóczy"
 		adm = 3
 		dip = 1
 		mil = 2
@@ -178,7 +178,7 @@ capital = 1951	# Alba Iulia
 1665.1.1 = {
 	monarch = {
 		name = "Ferenc I"
-		dynasty = "RÃ¡kÃ³czy"
+		dynasty = "Rákóczy"
 		adm = 3
 		dip = 0
 		mil = 1
@@ -189,7 +189,7 @@ capital = 1951	# Alba Iulia
 	heir = {
 		name = "Ferenc"
 		monarch_name = "Ferenc II"
-		dynasty = "RÃ¡kÃ³czy"
+		dynasty = "Rákóczy"
 		birth_date = 1676.3.27
 		death_date = 1735.4.8
 		claim = 95
@@ -202,7 +202,7 @@ capital = 1951	# Alba Iulia
 1691.1.1 = {
 	monarch = {
 		name = "Ferenc II"
-		dynasty = "RÃ¡kÃ³czy"
+		dynasty = "Rákóczy"
 		adm = 4
 		dip = 5
 		mil = 4
