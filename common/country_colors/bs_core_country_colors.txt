@@ -1,0 +1,8 @@
+# Unit colours for the countries added by Better Slavic.
+
+# Belarus
+BLR = {
+	color1 = { 113 194 160 }
+	color2 = { 255 255 255 }
+	color3 = { 113 194 160 }
+}
